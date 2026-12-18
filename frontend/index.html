@@ -57,7 +57,7 @@
 </div>
 <div class="toast" id="toast"></div>
 <script>
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://studymateai-production-e06dee0f.up.railway.app/";
 const $ = id => document.getElementById(id);
 let busy = false;
 function toast(message){const el=$("toast");el.textContent=message;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),3200)}
