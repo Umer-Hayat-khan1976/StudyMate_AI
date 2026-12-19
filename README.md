@@ -1,6 +1,7 @@
 # StudyMate AI
 
 A document-grounded study assistant built with FastAPI, Gemini API, NumPy vector search, and a responsive HTML/CSS/JavaScript frontend.
+**Live Link** : https://studymateai-frontend-drqy.vercel.app/
 
 ## Features
 - Upload PDF and TXT study documents.
